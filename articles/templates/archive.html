@@ -1,0 +1,18 @@
+<body>
+    <div class="header">
+        <img src="https://i.pinimg.com/736x/5d/e9/ab/5de9ab663819123860b2ff119bd5d75c.jpg" />
+    </div>
+    
+    <div class="archive">
+        {% for post in posts %}
+        <div class="one-post">
+            <h2 class="post-title">{{ post.title }}</h2>
+            <div class="article-info">
+                <div class="article-author">{{ post.author.username }}</div>
+                <div class="article-created-date">{{ post.created_date }}</div>
+            </div>
+            <p class="article-text">{{ post.get_excerpt }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</body>
